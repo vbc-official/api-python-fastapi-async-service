@@ -1,0 +1,17 @@
+{
+  "name": "api-python-fastapi-async-service",
+  "displayName": "Async Python Microservices with FastAPI, Pydantic, and Lifespan (Microservices Python Bất đồng bộ với FastAPI, Pydantic và Lifespan)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-python-fastapi-async-service",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Async Python Microservices with FastAPI, Pydantic, and Lifespan | Microservices Python Bất đồng bộ với FastAPI, Pydantic và Lifespan - Xây dựng microservices Python đồng thời cao bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-python-fastapi-async-service (Microservices Python Bất đồng bộ với FastAPI, Pydantic và Lifespan) to my current task",
+    "Validate inputs and checklist for api-python-fastapi-async-service"
+  ]
+}
